@@ -1,0 +1,28 @@
+name: Publish signed update
+on:
+  push:
+    branches: [main]
+    paths: [update.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eu
+          curl -fsSL --retry 4 "$(jq -r .url update.json)" -o package
+          test "$(stat -c%s package)" = "$(jq -r .size update.json)"
+          echo "$(jq -r .sha256 update.json)  package" | sha256sum -c -
+          mkdir site
+          cp update.json site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
