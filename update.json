@@ -1,10 +1,10 @@
 {
-    "version":  "9.0.1",
-    "url":  "https://github.com/jtsdnsc7nk-boop/fluffytools-updates/releases/download/v9.0.1/FluffyTools-9.0.1.bin",
+    "version":  "9.0.2",
+    "url":  "https://github.com/jtsdnsc7nk-boop/fluffytools-updates/releases/download/v9.0.2/FluffyTools-9.0.2.bin",
     "date":  "2026-12-30",
-    "changelog":  "Enable signed updates through GitHub Pages and Releases.",
-    "size":  101216,
-    "sha256":  "93f750f70684e09e3597f2f708be327c064bb35878cef4370967f0596616980a",
+    "changelog":  "Check required files before installation, keep checking after cancellation and support Pages outages.",
+    "size":  101552,
+    "sha256":  "3434416673ba20b476aced540d7a957352e70aa7c82d5efbee7370034a076d0b",
     "compatibility":  "Windows AEFT [18.0,99.9] CSXS 9+",
-    "signature":  "g7Ey6KnL1INDKLwCcxm9QMIPW7a+d8jSmg/bt4U9rQSgP0WJfRtQmR1mP7vrHyYp6sRvRTHSDXO+9/C2GYik0qo2HyAFntMwXjx5Ak2XucOP3RtSR2KuKJFg5mvdaUmn2YDJJW03Wfd71qMVuHFA23M+T+dV46necD++7T4Ndcj41tZiLdiEjFH/aRTx7wwAczABlGQCYJnQs7zgc0xP8AUMtkynQXHtK1vVBAU8hnPfy6PZSOSccWktFd2OYcMocHKCbj3N3WxuUW3WXZSaxLom6srEvT+su13j4ycVD7gzaN8pVeUUfj/iRwK/pnbQtRur/H4c36xulIufx4zps5fVznXWoAFH56EIZsklq31Zya2YV8AxieeETvir3hAfTB3c6zTTEBLgImleFizWulWsVpr9Yg/OJ/GUI0D6fuApL7axyjo+wG3lgX90YqWBlWwpDwqFjkKAhPZORWQ/umLjDOe+cnpH2PcndNJUpqHm/43b/vkEysHklvt8zDz0"
+    "signature":  "DqHaCSHGnlTsThqDHZEHj2Fq7MtzTGoTPIzs2/coazis88+/5ZKPeNfFXiDDgIEpEMk8yDsi8HXTDLVHEPPw3Y7M4K12vuQ5+lmX5jPjO2fNHqbnvPVmWo9XsEkSdLzioXyfTADPNGcaqyIhvU1FY9K+uh9zID/0mZB/H1ow6UwePPL4YivPaJtuTPDqOxFgGDCAkJ4kT6pUpKwAbagmcEdOosk0AP0tnDdyxTz4egJwkY6lZe+3ExS/Zu1UpVAHqDRb4ByMVCVU5/IdqFIyfQvP4ePAqeXobBcmCFrh/7E7B9JGu2yCEaUd5jBwCJ/nU26LFcRE1TV2+KxiaYokfuTz+gO5ubnUZezhA2N8GrNbBNMqfmLXy+Um75Mw10Wk+vVB6G0TCeVzikKtal361qFTj//HimoErfsXPNXiOpwJ8EfGnYn2LPz7Qjn2ujDIlia1I6kInZHaZ9SAJVnYueE44/ZMNX/KOUlC7AYb8IXJnebE9BEEzf+gVpg1K/Rt"
 }
